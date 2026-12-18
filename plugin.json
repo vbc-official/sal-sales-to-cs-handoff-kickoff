@@ -1,0 +1,17 @@
+{
+  "name": "sal-sales-to-cs-handoff-kickoff",
+  "displayName": "Seamless Sales-to-Customer-Success Handoff and Kickoff Calls (Bàn giao liền mạch từ Sales sang Customer Success và họp Kickoff hiệu quả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-sales-to-cs-handoff-kickoff",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Seamless Sales-to-Customer-Success Handoff and Kickoff Calls | Bàn giao liền mạch từ Sales sang Customer Success và họp Kickoff hiệu quả - Chuẩn hóa bộ hồ sơ bàn giao nội bộ từ Sales",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-sales-to-cs-handoff-kickoff (Bàn giao liền mạch từ Sales sang Customer Success và họp Kickoff hiệu quả) to my current task",
+    "Validate inputs and checklist for sal-sales-to-cs-handoff-kickoff"
+  ]
+}
